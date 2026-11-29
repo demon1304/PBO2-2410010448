@@ -8,22 +8,21 @@ package id.ac.uniska.pbo2.p10.mvc.siperpus.view;
  *
  * @author RICKY ABDILLAH
  */
-public class JendelaBuku extends javax.swing.JPanel {
+public class JendelaBuku extends javax.swing.JFrame {
 
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(JendelaBuku.class.getName());
     
     /**
      * Creates new form JendelaBuku
      */
-    public JendelaBuku() {
+    public JendelaBuku(String judul) {
         initComponents();
         setTitle(judul);
-        setSize(900, 520);
         setLocationRelativeTo(null);
     }
 
     public PanelBuku getBukuPanel(){
-        return BukuPanel;
+        return bukuPanel;
     }
     
     /**
@@ -35,7 +34,7 @@ public class JendelaBuku extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        panelBuku1 = new id.ac.uniska.pbo2.p10.mvc.siperpus.view.PanelBuku();
+        bukuPanel = new id.ac.uniska.pbo2.p10.mvc.siperpus.view.PanelBuku();
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
@@ -43,20 +42,20 @@ public class JendelaBuku extends javax.swing.JPanel {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(panelBuku1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(bukuPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap())
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(panelBuku1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(bukuPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap())
         );
     }// </editor-fold>//GEN-END:initComponents
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private id.ac.uniska.pbo2.p10.mvc.siperpus.view.PanelBuku panelBuku1;
+    private id.ac.uniska.pbo2.p10.mvc.siperpus.view.PanelBuku bukuPanel;
     // End of variables declaration//GEN-END:variables
 }
