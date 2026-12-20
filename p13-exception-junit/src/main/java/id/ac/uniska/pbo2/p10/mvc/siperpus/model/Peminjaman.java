@@ -1,0 +1,33 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package id.ac.uniska.pbo2.p10.mvc.siperpus.model;
+
+import java.time.LocalDate;
+
+/**
+ *
+ * @author Ricky Abdillah
+ */
+public record Peminjaman(int id, int anggotaId, int bukuId, LocalDate tanggalPinjam,
+        LocalDate jatuhTempo, LocalDate tanggalKembali, long denda) {
+
+    public boolean sudahKembali() {
+        return tanggalKembali != null;
+    }
+
+    public Peminjaman denganId(int idBaru) {
+        return new Peminjaman(idBaru, anggotaId, bukuId, tanggalPinjam, jatuhTempo,
+                tanggalKembali, denda);
+    }
+
+    /**
+     * Salinan peminjaman yang sudah selesai pada tanggal tertentu dengan denda
+     * tertentu.
+     */
+    public Peminjaman selesai(LocalDate tanggal, long dendaAkhir) {
+        return new Peminjaman(id, anggotaId, bukuId, tanggalPinjam, jatuhTempo, tanggal,
+                dendaAkhir);
+    }
+}
