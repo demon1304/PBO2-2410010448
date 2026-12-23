@@ -1,38 +1,8 @@
 
 # P14 - SiPerpus (Sistem Informasi Perpustakaan)
 
-## Deskripsi
-SiPerpus merupakan aplikasi desktop berbasis Java untuk mengelola data perpustakaan. Aplikasi ini dibuat menggunakan Java Swing, Maven, JDBC, dan MySQL.
-
-## Fitur Aplikasi
-1. CRUD data anggota.
-2. CRUD data buku.
-3. Transaksi peminjaman dan pengembalian buku.
-4. Pengelolaan stok buku secara otomatis.
-5. Perhitungan denda keterlambatan.
-6. Laporan riwayat peminjaman.
-7. Filter laporan berdasarkan status peminjaman.
-8. Rekap peminjaman buku.
-9. Ekspor laporan ke format CSV.
-
-## Teknologi
-- Java 21
-- Maven
-- Java Swing
-- MySQL
-- JDBC
-- FlatLaf
-- JUnit 5
-
-## Struktur Pengujian
-Pengujian unit dilakukan menggunakan JUnit 5.
-
-Hasil pengujian:
-- Total pengujian: 39
-- Status: Lulus
-
 ## Screenshot
-
+<img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/f53b9fd8-0d77-4a9a-ab93-d23e5c75fe0d" />
 
 ## Jawaban Praktikum 6
 
