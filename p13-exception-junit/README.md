@@ -15,15 +15,8 @@ Rincian target pengujian:
 
 ### Screenshot Test Results
 
-Simpan screenshot asli panel **Test Results** dari NetBeans yang memperlihatkan 33 test lulus pada:
+<img width="1920" height="1080" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/3b4972a2-95b2-4d01-8391-7d02442ca492" />
 
-`docs/screenshots/test-results.png`
-
-Kemudian gambar akan ditampilkan di bawah ini:
-
-![Test Results – 33 test lulus](docs/screenshots/test-results.png)
-
-> Ganti file gambar di lokasi tersebut dengan screenshot hasil pengujian milik sendiri. Jangan menggunakan screenshot yang belum menunjukkan 33 test lulus.
 
 ## 2. Catatan Hasil Eksperimen Praktikum 6
 
